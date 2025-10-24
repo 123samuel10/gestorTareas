@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Título de la página que aparece en la pestaña del navegador -->
+  <title>Gestor de Tareas Samuel</title>
+
+  <!-- Enlace al archivo CSS donde está el diseño del sistema -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Título principal del sistema -->
+  <h1>Gestor de Tareas Samuel</h1>
+
+  <!-- Contenedor donde está el input y los botones -->
+  <div class="contenedor">
+    <!-- Caja de texto para escribir el nombre de la tarea -->
+    <input type="text" id="tareaInput" placeholder="Escribe una tarea">
+
+    <!-- Botón para agregar una nueva tarea -->
+    <button onclick="agregarTarea()">Agregar</button>
+
+    <!-- Botón que borra todas las tareas completadas -->
+    <button onclick="borrarCompletadas()">Borrar Completadas</button>
+
+    <!-- Botón que solo muestra las tareas pendientes -->
+    <button onclick="mostrarPendientes()">Ver Pendientes</button>
+
+    <!-- Botón que muestra todas las tareas (completadas o no) -->
+    <button onclick="mostrarTodas()">Ver Todas</button>
+  </div>
+
+  <!-- Lista donde se mostrarán todas las tareas -->
+  <ul id="listaTareas"></ul>
+
+  <!-- Archivo principal con toda la lógica en JavaScript -->
+  <script src="app.js"></script>
+
+  <!-- Archivo de pruebas donde se prueban los comportamientos del sistema -->
+  <script src="pruebas.js"></script>
+
+</body>
+</html>
