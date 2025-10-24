@@ -1,17 +1,10 @@
-// ======================================================
-// pruebas.js
-// Autor: Samuel Salcedo
-// Descripción: Archivo que contiene pruebas simples basadas
-// en comportamiento (BDD) para el Gestor de Tareas.
-// Estas pruebas verifican que el sistema cumpla las acciones
-// básicas que el usuario puede realizar.
-// ======================================================
+
 
 console.log("===== INICIO DE PRUEBAS BDD =====");
 
-// ======================================================
-// Escenario 1: El usuario agrega una tarea nueva
-// ======================================================
+
+// Parte 1: El usuario agrega una tarea nueva
+
 console.log("Escenario 1: El usuario agrega una tarea nueva");
 
 // Limpiamos el arreglo de tareas antes de probar
@@ -30,9 +23,9 @@ if (tareas.length === 1 && tareas[0].texto === "Estudiar para el examen") {
   console.log("Prueba fallida: la tarea no se agregó bien");
 }
 
-// ======================================================
-// Escenario 2: El usuario marca una tarea como completada
-// ======================================================
+
+// Parte 2: El usuario marca una tarea como completada
+
 console.log("Escenario 2: El usuario marca una tarea como completada");
 
 // Simulamos el cambio de estado de la tarea
@@ -46,9 +39,9 @@ if (tareas[0].completada === true) {
   console.log(" Prueba fallida: la tarea no cambió de estado");
 }
 
-// ======================================================
-// Escenario 3: El usuario borra las tareas completadas
-// ======================================================
+
+// Parte  3: El usuario borra las tareas completadas
+
 console.log("Escenario 3: El usuario borra las tareas completadas");
 
 // Ejecutamos la función que borra las tareas completadas
@@ -63,10 +56,9 @@ if (tareas.length === 0) {
 
 console.log("===== FIN DE PRUEBAS =====");
 
-// ======================================================
+
 // NOTA FINAL:
 // Estas pruebas se basan en el enfoque BDD (Behavior Driven Development),
 // que busca validar que el sistema se comporte correctamente según las
 // acciones esperadas del usuario. No se usan librerías externas, solo
 // pruebas simples con console.log para observar los resultados.
-// ======================================================

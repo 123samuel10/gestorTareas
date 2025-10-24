@@ -1,8 +1,6 @@
-// ======================================================
-// GESTOR DE TAREAS - Samuel Salcedo
-// Proyecto simple en JavaScript para agregar, eliminar 
-// y marcar tareas como completadas o pendientes.
-// ======================================================
+
+// GESTOR DE TAREAS 
+
 
 // Arreglo donde se guardarán todas las tareas creadas
 let tareas = [];
