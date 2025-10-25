@@ -112,13 +112,35 @@ function mostrarPendientes() {
 // ======================================================
 function borrarCompletadas() {
   // Filtramos las tareas que aún no se han completado
-  tareas = tareas.filter(t => !t.completada);
+  // Usamos splice para modificar el arreglo en su lugar
+  for (let i = tareas.length - 1; i >= 0; i--) {
+    if (tareas[i].completada) {
+      tareas.splice(i, 1);
+    }
+  }
   mostrarTodas(); // Volvemos a mostrar la lista
 }
 
 // ======================================================
+// EXPORTACIÓN PARA NODE.JS (usado en las pruebas BDD)
+// ======================================================
+// Esta parte permite que las funciones se puedan importar
+// en Node.js para las pruebas, pero no afecta el funcionamiento
+// en el navegador.
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    agregarTarea,
+    mostrarTodas,
+    mostrarPendientes,
+    borrarCompletadas,
+    getTareas: () => tareas,
+    setTareas: (nuevasTareas) => { tareas = nuevasTareas; }
+  };
+}
+
+// ======================================================
 // NOTA:
-// Este código fue desarrollado aplicando un enfoque de 
-// BDD (Behavior-Driven Development), realizando pruebas 
-// simples de comportamiento en el archivo pruebas.js.
+// Este código fue desarrollado aplicando un enfoque de
+// BDD (Behavior-Driven Development), realizando pruebas
+// con Cucumber.js usando escenarios en lenguaje Gherkin.
 // ======================================================
